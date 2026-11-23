@@ -2,9 +2,9 @@
 
 i'm currently an NYU student majoring in computer science and math.
 
-i hope i love what i do. Personally my sense of self-worth comes from a deep **conviction** in what I do and asking whether it creates real value for anyone besides me.
+i am someone who likes what they do. Personally, my sense of self-worth comes from a deep **conviction** in what I do and the real value that it creates for society.
 
-i'm a huge **0-to-1** person, and I admire people who start from a blank page and ship. I like products that are minimal on purpose, as u can possibly tell, a huge minimalism. 
+i'm a huge **0-to-1** person, and I admire people who start from a blank page and ship. I like products that are minimal on purpose, as u can possibly tell, i'm a huge minimalism. 
 
 I always look forward to discussing technology with everyone in the open-source community.
 
