@@ -1,7 +1,5 @@
 <h2 align="center">Hi There 👋</h2>
 
-<hr>
-
 i'm currently an NYU student majoring in computer science and math.
 
 i hope i love what i do. Personally my sense of self-worth comes from a deep **conviction** in what I do and asking whether it creates real value for anyone besides me.
