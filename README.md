@@ -1,10 +1,12 @@
 <h2 align="center">Hi There 👋</h2>
 
-i am someone who likes what they do. Personally, my sense of self-worth comes from a deep **conviction** in what I do and the real value that it creates for society.
+My name is Linhua Zhou. 
 
-i'm a huge **0-to-1** person, and I admire people who start from a blank page and ship. I like products that are minimal on purpose, as u can possibly tell, i'm a huge minimalism. 
+I am someone who likes what they do. 
 
-I always look forward to discussing technology with everyone in the open-source community.
+I'm a huge **0-to-1** person, and I admire people who start from a blank page and ship. I'm a huge minimalism, and I particularly like products that are minimal on purpose.
+
+Always look forward to discussing technology with everyone in the open-source community.
 
 <p align="center">
   <a href="https://x.com/LinhuaZhouappx"><img src="https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white" alt="X"></a>
