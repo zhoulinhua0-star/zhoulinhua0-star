@@ -1,6 +1,6 @@
 <h2 align="center">Hi There 👋</h2>
 
-My name is Linhua Zhou. 
+My name is Linhua Zhou 周琳桦.
 
 I am someone who likes what they do. 
 
