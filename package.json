@@ -1,0 +1,28 @@
+{
+  "name": "profile-cards",
+  "version": "1.0.0",
+  "description": "<h2 align=\"center\">Hi There 👋</h2>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zhoulinhua0-star/zhoulinhua0-star.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/zhoulinhua0-star/zhoulinhua0-star/issues"
+  },
+  "homepage": "https://github.com/zhoulinhua0-star/zhoulinhua0-star#readme",
+  "private": true,
+  "dependencies": {
+    "@fontsource/jetbrains-mono": "5.3.1",
+    "@fontsource/noto-sans-sc": "5.3.2",
+    "simple-icons": "16.41.0",
+    "subset-font": "2.10.0"
+  },
+  "scripts": {
+    "build": "node profile/render.mjs",
+    "fetch": "node profile/fetch.mjs"
+  }
+}

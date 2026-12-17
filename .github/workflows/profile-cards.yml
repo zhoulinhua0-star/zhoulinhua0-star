@@ -1,0 +1,31 @@
+name: Profile cards
+on:
+  schedule:
+    - cron: '17 5 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['profile/**', '!profile/cards/**', '!profile/data/**', 'package*.json']
+permissions:
+  contents: write
+concurrency: profile-cards
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run fetch
+      - run: npm run build
+      - name: Commit if anything changed
+        run: |
+          git add README.md profile/cards profile/data
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update contribution cards'
+          git push
