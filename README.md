@@ -1,3 +1,5 @@
+![Profile views](https://komarev.com/ghpvc/?username=zhoulinhua0-star)
+
 <p align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/cards/header-phone-dark.svg"><source media="(max-width: 600px)" srcset="profile/cards/header-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="Hi There 👋"></picture></p>
 
 <p align="center"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="profile/cards/intro-phone-dark.svg"><source media="(max-width: 600px)" srcset="profile/cards/intro-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/intro-dark.svg"><img src="profile/cards/intro-light.svg" width="100%" alt="My name is Linhua Zhou 周琳桦. I am someone who likes what they do. I'm a huge 0-to-1 person, and I admire people who start from a blank page and ship. I'm a huge minimalism, and I particularly like products that are minimal on purpose. Always look forward to discussing technology with everyone in the open-source community."></picture></p>

@@ -166,6 +166,7 @@ for (const [theme, t] of Object.entries(THEMES)) for (const phone of [false, tru
 const pic = (name, alt, w = '100%') => { const f = v => `profile/cards/${name}-${v}.svg`; return `<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="${f('phone-dark')}"><source media="(max-width: 600px)" srcset="${f('phone-light')}"><source media="(prefers-color-scheme: dark)" srcset="${f('dark')}"><img src="${f('light')}" width="${w}" alt="${esc(alt)}"></picture>`; };
 const yearAlt = `${total.toLocaleString('en-US')} contributions in the last year`;
 writeFileSync(here('../README.md'), [
+  '![Profile views](https://komarev.com/ghpvc/?username=zhoulinhua0-star)',
   `<p align="center">${pic('header', 'Hi There 👋')}</p>`,
   `<p align="center">${pic('intro', plain.join(' '))}</p>`,
   `<p align="center">${pic('year', yearAlt)}</p>`,
